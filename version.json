@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "1.0.5",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.0.6",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "No server online check -> Added real-time Online/Offline & ping ms status on server cards",
+    "No Disconnect button on notification -> Added clickable Disconnect pill in iOS-glass notification",
+    "False Online ping on broken/auth-failed servers -> Added real SOCKS5/HTTP/TLS/SSH protocol check",
     "Long config links & no file share -> Added compact OTUNv3 links, Save .otun & Share File",
     "Plain VPN notification -> Added iOS-glass live notification with colorful Down/Up KB/s",
-    "Fake SOCKS5/HTTP connect -> Added RFC 1928/1929 & HTTP 407 pre-flight verification",
     "Browser redirect on update -> Direct in-app APK downloader & installer"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
