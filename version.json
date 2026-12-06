@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 20,
-  "latestVersionName": "1.1.9",
+  "latestVersionCode": 21,
+  "latestVersionName": "1.2.0",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fixed SSH Authentication failed on SlowDNS/OpenSSH servers by adding keyboard-interactive & none auth fallback",
-    "Improved SSH connection error diagnostics in Logs",
-    "Includes all v1.1.8 fixed Home UI, Config Message glass popup, and anti-stall sockopt"
+    "Short 1-line Logs format for clean readability",
+    "Crisp protocol names: VLESS/VMess/Trojan SSL Proxy, TCP Proxy, WS TLS, TCP TLS & None TLS",
+    "32-bit (armeabi-v7a) + 64-bit (arm64-v8a) support kept compact at ~21 MB"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
