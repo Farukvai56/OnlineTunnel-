@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.0.4",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.0.5",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fake SOCKS5/HTTP connect on wrong auth -> Added RFC 1928/1929 & HTTP 407 pre-flight check",
-    "SOCKS5/HTTP DNS closed pipe error -> Switched Xray DNS to DoH (443) with TCP fallback",
-    "Browsing stuck after VPN connect -> Fixed IPv6 routing, SSH UDP-DNS & real TCP DNS",
-    "All servers showed UDP -> Fixed server cards to display real protocol & transport",
-    "Browser redirect on update -> Added direct in-app APK downloader & installer"
+    "No server online check -> Added real-time Online/Offline & ping ms status on server cards",
+    "Long config links & no file share -> Added compact OTUNv3 links, Save .otun & Share File",
+    "Plain VPN notification -> Added iOS-glass live notification with colorful Down/Up KB/s",
+    "Fake SOCKS5/HTTP connect -> Added RFC 1928/1929 & HTTP 407 pre-flight verification",
+    "Browser redirect on update -> Direct in-app APK downloader & installer"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
