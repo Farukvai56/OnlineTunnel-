@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 11,
-  "latestVersionName": "1.1.0",
+  "latestVersionCode": 12,
+  "latestVersionName": "1.1.1",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
+    "darktunnel:// VLESS + Proxy Inject failed -> Added HTTP Proxy Inject relay & full SNI/proxy import",
+    "Added Tunnel Protocol selector button & HTTP Proxy Inject ON/OFF switch in Config editor",
     "SSH Payload authenticated then failed verify on Android 11 -> Fixed readNBytes in SshDnsttEngine",
-    "Removed server Online/Offline ping clutter -> Clean server list cards",
     "Disconnect button inside notification -> Moved Disconnect below card (standard Android VPN style)",
-    "Added VLESS + Reality (pbk, sid, fp, xtls-rprx-vision) protocol & link import support",
-    "Added live HH:MM:SS timer & colorful Down/Up KB/s in iOS-glass notification"
+    "Added VLESS + Reality (pbk, sid, fp, xtls-rprx-vision) & live HH:MM:SS notification timer"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
