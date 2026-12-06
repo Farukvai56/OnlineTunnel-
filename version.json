@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 10,
-  "latestVersionName": "1.0.9",
+  "latestVersionCode": 11,
+  "latestVersionName": "1.1.0",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
+    "SSH Payload authenticated then failed verify on Android 11 -> Fixed readNBytes in SshDnsttEngine",
     "Removed server Online/Offline ping clutter -> Clean server list cards",
     "Disconnect button inside notification -> Moved Disconnect below card (standard Android VPN style)",
     "Added VLESS + Reality (pbk, sid, fp, xtls-rprx-vision) protocol & link import support",
-    "Added live HH:MM:SS timer & colorful Down/Up KB/s in iOS-glass notification",
-    "Added custom Sec/Min/Hour/Day/Year lock expiry & compact OTUNv3 share/save"
+    "Added live HH:MM:SS timer & colorful Down/Up KB/s in iOS-glass notification"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
