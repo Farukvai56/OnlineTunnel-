@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 18,
-  "latestVersionName": "1.1.7",
+  "latestVersionCode": 19,
+  "latestVersionName": "1.1.8",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Clear protocol labels (SSH SlowDNS, V2Ray DNSTT, SIM/Net DNS, Google DoH DNS, DoT) without Port clutter",
-    "Added Live HTML Config Message Preview in Config Editor & iOS Glass Config Message card on Home",
-    "Updated Online Tunnel iOS glass protocol showcase & faster connection verification"
+    "Fixed Home screen layout (no vertical bounce/scroll) with compact Config Message iOS glass popup",
+    "Unique protocol names everywhere: VLESS TCP TLS, VLESS WebSocket TLS / None TLS, SSH Payload, SSH SSL, SSH SlowDNS",
+    "Added Xray sockopt keepalive + TCP_NODELAY & faster connection verification to prevent traffic stalls"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
