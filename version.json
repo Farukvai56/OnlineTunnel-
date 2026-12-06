@@ -1,13 +1,11 @@
 {
-  "latestVersionCode": 15,
-  "latestVersionName": "1.1.4",
+  "latestVersionCode": 16,
+  "latestVersionName": "1.1.5",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fixed TLS peer cert is invalid & Proxy Inject WS TLS relay",
-    "Changed exported config link prefix to Otun:// (with OTUNv3: compatibility)",
-    "Fixed Unicode/fancy-font/emoji .otun filename sanitization",
-    "Moved Import, Export & Reset buttons to Servers tab for cleaner Home screen"
+    "Fixed post-connect DNS timeout (context deadline exceeded on https://1.1.1.1/dns-query) via FakeDNS + TCP DNS fallback for DNSTT",
+    "Includes all v1.1.4 TLS relay, Otun:// prefix, filename sanitization & Servers tab updates"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
