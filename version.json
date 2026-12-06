@@ -1,11 +1,12 @@
 {
-  "latestVersionCode": 16,
-  "latestVersionName": "1.1.5",
+  "latestVersionCode": 17,
+  "latestVersionName": "1.1.6",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fixed post-connect DNS timeout (context deadline exceeded on https://1.1.1.1/dns-query) via FakeDNS + TCP DNS fallback for DNSTT",
-    "Includes all v1.1.4 TLS relay, Otun:// prefix, filename sanitization & Servers tab updates"
+    "Strict protocol isolation: SlowDNS, SSH Direct, SSH Payload, SSH SSL/TLS, and SOCKS5 no longer mix when switching protocols",
+    "Fixed SSH SlowDNS connection & DNS timeouts (increased KEX timeout to 45s & DNS timeout to 15s for SlowDNS)",
+    "Includes all v1.1.5 FakeDNS and v1.1.4 improvements"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
