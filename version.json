@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "1.0.6",
+  "latestVersionCode": 8,
+  "latestVersionName": "1.0.7",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "No Disconnect button on notification -> Added clickable Disconnect pill in iOS-glass notification",
-    "False Online ping on broken/auth-failed servers -> Added real SOCKS5/HTTP/TLS/SSH protocol check",
-    "Long config links & no file share -> Added compact OTUNv3 links, Save .otun & Share File",
-    "Plain VPN notification -> Added iOS-glass live notification with colorful Down/Up KB/s",
-    "Browser redirect on update -> Direct in-app APK downloader & installer"
+    "NoSuchMethodError readNBytes crash on Android 11 -> Replaced with API-24 safe stream skip",
+    "No running time in notification -> Added live HH:MM:SS timer in iOS-glass notification",
+    "Lock expiry only in days -> Added custom Sec/Min/Hour/Day/Year expiry selector",
+    "No Disconnect button on notification -> Added clickable Disconnect pill in notification",
+    "False Online ping on broken servers -> Real SOCKS5/HTTP/TLS/SSH protocol verification"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
