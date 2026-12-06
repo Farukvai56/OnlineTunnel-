@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 8,
-  "latestVersionName": "1.0.7",
+  "latestVersionCode": 9,
+  "latestVersionName": "1.0.8",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
+    "SlowDNS showed fake Online (70ms) -> Now queries authoritative nameserverDomain (SERVFAIL=Offline)",
     "NoSuchMethodError readNBytes crash on Android 11 -> Replaced with API-24 safe stream skip",
     "No running time in notification -> Added live HH:MM:SS timer in iOS-glass notification",
     "Lock expiry only in days -> Added custom Sec/Min/Hour/Day/Year expiry selector",
-    "No Disconnect button on notification -> Added clickable Disconnect pill in notification",
-    "False Online ping on broken servers -> Real SOCKS5/HTTP/TLS/SSH protocol verification"
+    "No Disconnect button on notification -> Added clickable Disconnect pill in notification"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
