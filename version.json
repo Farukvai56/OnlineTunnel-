@@ -1,7 +1,13 @@
 {
-  "latestVersionCode": 1,
-  "latestVersionName": "1.0.0",
+  "latestVersionCode": 2,
+  "latestVersionName": "1.0.1",
   "forceUpdate": true,
-  "message": "Bug fixes and performance improvements.",
+  "sizeLabel": "21 MB",
+  "changelog": [
+    "Fixed browsing & DNS forwarding across SSH, V2Ray, SOCKS5 and HTTP/HTTPS",
+    "Added IPv6 tunnel routing to prevent mobile SIM traffic stalls",
+    "Added vmess://, trojan://, ss://, socks5:// and http(s):// link import",
+    "Added bottom-sheet updater with release notes & faster reconnects"
+  ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
