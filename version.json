@@ -1,12 +1,11 @@
 {
-  "latestVersionCode": 21,
-  "latestVersionName": "1.2.0",
+  "latestVersionCode": 22,
+  "latestVersionName": "1.2.1",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Short 1-line Logs format for clean readability",
-    "Crisp protocol names: VLESS/VMess/Trojan SSL Proxy, TCP Proxy, WS TLS, TCP TLS & None TLS",
-    "32-bit (armeabi-v7a) + 64-bit (arm64-v8a) support kept compact at ~21 MB"
+    "Added iOS Frosted-Glass App Settings button & screen (General, SSH, Proxy/TLS, DNSTT, Custom DNS, HTTP Ping & Auto Reconnect)",
+    "Includes v1.2.0 short 1-line Logs, crisp protocol names & 32-bit/64-bit support"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
