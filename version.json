@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 9,
-  "latestVersionName": "1.0.8",
+  "latestVersionCode": 10,
+  "latestVersionName": "1.0.9",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "SlowDNS showed fake Online (70ms) -> Now queries authoritative nameserverDomain (SERVFAIL=Offline)",
-    "NoSuchMethodError readNBytes crash on Android 11 -> Replaced with API-24 safe stream skip",
-    "No running time in notification -> Added live HH:MM:SS timer in iOS-glass notification",
-    "Lock expiry only in days -> Added custom Sec/Min/Hour/Day/Year expiry selector",
-    "No Disconnect button on notification -> Added clickable Disconnect pill in notification"
+    "Removed server Online/Offline ping clutter -> Clean server list cards",
+    "Disconnect button inside notification -> Moved Disconnect below card (standard Android VPN style)",
+    "Added VLESS + Reality (pbk, sid, fp, xtls-rprx-vision) protocol & link import support",
+    "Added live HH:MM:SS timer & colorful Down/Up KB/s in iOS-glass notification",
+    "Added custom Sec/Min/Hour/Day/Year lock expiry & compact OTUNv3 share/save"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
