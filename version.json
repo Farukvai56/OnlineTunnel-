@@ -1,14 +1,13 @@
 {
-  "latestVersionCode": 14,
-  "latestVersionName": "1.1.3",
+  "latestVersionCode": 15,
+  "latestVersionName": "1.1.4",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Xray failed on allowInsecure -> Removed deprecated allowInsecure for Xray 26.11.9",
-    "VLESS WS TLS Proxy port -> Default HTTP proxy port 8080 for darktunnel://",
-    "Accidental server delete -> Added Delete Server confirmation dialog",
-    "Unclear top-right icons -> Replaced with labeled Import, Export & Reset glass pills",
-    "Added Tunnel Protocol selector button & HTTP Proxy Inject ON/OFF switch"
+    "Fixed TLS peer cert is invalid & Proxy Inject WS TLS relay",
+    "Changed exported config link prefix to Otun:// (with OTUNv3: compatibility)",
+    "Fixed Unicode/fancy-font/emoji .otun filename sanitization",
+    "Moved Import, Export & Reset buttons to Servers tab for cleaner Home screen"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
