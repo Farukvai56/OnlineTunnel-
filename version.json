@@ -1,13 +1,14 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.0.1",
+  "latestVersionCode": 3,
+  "latestVersionName": "1.0.2",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fixed browsing & DNS forwarding across SSH, V2Ray, SOCKS5 and HTTP/HTTPS",
-    "Added IPv6 tunnel routing to prevent mobile SIM traffic stalls",
-    "Added vmess://, trojan://, ss://, socks5:// and http(s):// link import",
-    "Added bottom-sheet updater with release notes & faster reconnects"
+    "Browsing stuck after VPN connect -> Fixed IPv6 routing, SSH UDP-DNS & real TCP DNS",
+    "All servers showed UDP -> Fixed server cards to display real protocol & transport",
+    "Direct links failed -> Added full vmess://, trojan://, ss://, socks5:// & http(s):// import",
+    "Browser redirect on update -> Added direct in-app APK downloader & installer",
+    "Notification text bleed & update sheet alignment -> Fixed opaque banner & bottom sheet"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
