@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 23,
-  "latestVersionName": "1.2.2",
+  "latestVersionCode": 24,
+  "latestVersionName": "1.2.3",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Instant VPN connect (just like DarkTunnel): establishes TUN immediately without blocking on 1.1.1.1 check",
-    "Always Reconnect now obeys App Settings (no unwanted 10s retry loop when disabled)",
-    "Wired Custom DNS, Allow LAN Access, SOCKS5/DNSTT Ports, Buffer Size, HTTP Ping & Debug Mode into VPN engine"
+    "Added DarkTunnel-style step-by-step connection logs: Connecting, Sending payload, Response: HTTP/1.1 101/200, SSH banner, Auth complete (ms) & Connected (ms)",
+    "Improved SlowDNS (dnstt-client) readiness wait up to 8s & error logging",
+    "Supports both 200 and 101 HTTP Proxy Inject responses for V2Ray"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
