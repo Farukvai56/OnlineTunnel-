@@ -1,11 +1,12 @@
 {
-  "latestVersionCode": 25,
-  "latestVersionName": "1.2.4",
+  "latestVersionCode": 26,
+  "latestVersionName": "1.3.0",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Clean DarkTunnel-style Logs (removed noisy uTLS, effective MTU, begin/end stream, SOCKS/DNS & latency spam)",
-    "Circular iOS Glass Settings icon button in top bar + Copy Settings button inside App Settings"
+    "New Official Royal Tunnel Logo applied across App Launcher Icon, Splash/TopBar, About & Status Bar Notification Icon",
+    "Clean native Notification with Online Tunnel title, running time/speed/data & always-visible uncolored Disconnect button",
+    "Added About Online Tunnel & Team Rules cards + Production SecurityGuard (anti-clone, cert pinning, anti-hook) & hardened R8 obfuscation"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
