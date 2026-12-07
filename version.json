@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 29,
-  "latestVersionName": "1.3.3",
+  "latestVersionCode": 30,
+  "latestVersionName": "1.3.4",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Real V2Ray server connectivity check before showing Connected",
-    "Added VLESS / VMess / Trojan TCP & WS switcher in SlowDNS mode",
-    "Clean single-line connection logs and direct .otun file import"
+    "Auto-clear logs on new connection and 5s timeout auto-retry",
+    "Live HTTP Ping logs with latency colors and custom config banner on connect",
+    "Real V2Ray server check and SlowDNS VLESS / VMess / Trojan switcher"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
