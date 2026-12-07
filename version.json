@@ -1,12 +1,11 @@
 {
-  "latestVersionCode": 24,
-  "latestVersionName": "1.2.3",
+  "latestVersionCode": 25,
+  "latestVersionName": "1.2.4",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Added DarkTunnel-style step-by-step connection logs: Connecting, Sending payload, Response: HTTP/1.1 101/200, SSH banner, Auth complete (ms) & Connected (ms)",
-    "Improved SlowDNS (dnstt-client) readiness wait up to 8s & error logging",
-    "Supports both 200 and 101 HTTP Proxy Inject responses for V2Ray"
+    "Clean DarkTunnel-style Logs (removed noisy uTLS, effective MTU, begin/end stream, SOCKS/DNS & latency spam)",
+    "Circular iOS Glass Settings icon button in top bar + Copy Settings button inside App Settings"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
