@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 28,
-  "latestVersionName": "1.3.2",
+  "latestVersionCode": 29,
+  "latestVersionName": "1.3.3",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "New Official Royal Tunnel Logo applied across App Launcher Icon, Splash/TopBar, About & Status Bar Notification Icon",
-    "Clean native Notification with Online Tunnel title, running time/speed/data & always-visible uncolored Disconnect button",
-    "Added About Online Tunnel & Team Rules cards + Production SecurityGuard (anti-clone, cert pinning, anti-hook) & hardened R8 obfuscation"
+    "Real V2Ray server connectivity check before showing Connected",
+    "Added VLESS / VMess / Trojan TCP & WS switcher in SlowDNS mode",
+    "Clean single-line connection logs and direct .otun file import"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
