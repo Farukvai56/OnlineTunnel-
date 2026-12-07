@@ -1,11 +1,12 @@
 {
-  "latestVersionCode": 22,
-  "latestVersionName": "1.2.1",
+  "latestVersionCode": 23,
+  "latestVersionName": "1.2.2",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Added iOS Frosted-Glass App Settings button & screen (General, SSH, Proxy/TLS, DNSTT, Custom DNS, HTTP Ping & Auto Reconnect)",
-    "Includes v1.2.0 short 1-line Logs, crisp protocol names & 32-bit/64-bit support"
+    "Instant VPN connect (just like DarkTunnel): establishes TUN immediately without blocking on 1.1.1.1 check",
+    "Always Reconnect now obeys App Settings (no unwanted 10s retry loop when disabled)",
+    "Wired Custom DNS, Allow LAN Access, SOCKS5/DNSTT Ports, Buffer Size, HTTP Ping & Debug Mode into VPN engine"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
