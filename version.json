@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 39,
-  "latestVersionName": "1.4.3",
+  "latestVersionCode": 40,
+  "latestVersionName": "1.4.4",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fixed Non-TLS VLESS startup error on Xray 26.x (restored 127.0.0.1 loopback relay for Non-TLS VLESS)",
-    "Includes v1.4.2 strict real HTTP verification and native TLS routing"
+    "Suppressed noisy Xray internal DNS/socket logs and switched to reliable TCP DNS over tunnel",
+    "Includes all v1.4.3 VLESS/V2Ray and in-app update fixes"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
