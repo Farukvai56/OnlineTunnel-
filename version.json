@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 35,
-  "latestVersionName": "1.3.9",
+  "latestVersionCode": 36,
+  "latestVersionName": "1.4.0",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Moved Direct Share button to each server row in Servers screen (supports Locked .otun & Otun:// link)",
-    "Real V2Ray tunnel verification & clean Home screen",
-    "In-app only update download (no browser redirect)"
+    "Battery optimization: paused background polling & notification updates when screen is off, wakeLock off by default",
+    "Real VPN TUN bandwidth stats via HevSocks5Tunnel (no fake loopback counting) & clean MM:SS Up/Down notification",
+    "Offline & online version lock enforcement for newer builds and locked configs"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
