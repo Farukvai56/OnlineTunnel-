@@ -1,11 +1,12 @@
 {
-  "latestVersionCode": 40,
-  "latestVersionName": "1.4.4",
+  "latestVersionCode": 41,
+  "latestVersionName": "1.4.5",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Suppressed noisy Xray internal DNS/socket logs and switched to reliable TCP DNS over tunnel",
-    "Includes all v1.4.3 VLESS/V2Ray and in-app update fixes"
+    "In-app Update check & download now work over active VPN tunnel (0 MB free-net support)",
+    "Separate Connected Message (Logs) & File Note with exact formatting and clickable links",
+    "Duplicate config import warning & clean warning on invalid/unsupported files"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
