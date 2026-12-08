@@ -1,12 +1,11 @@
 {
-  "latestVersionCode": 43,
-  "latestVersionName": "1.4.7",
+  "latestVersionCode": 44,
+  "latestVersionName": "1.4.8",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Lock active server while VPN is connected/connecting (imports save to Servers without switching)",
-    "Fixed swapped Upload/Download TUN bandwidth stats & boosted TCP buffer for fast throughput",
-    "Direct Share button beside each server always locks config before sharing"
+    "Prevented splash logo and welcome dialog from reappearing when returning from background or active VPN",
+    "Includes all v1.4.7 active-server lock, real TUN stats, and locked share improvements"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
