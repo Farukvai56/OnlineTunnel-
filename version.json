@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 41,
-  "latestVersionName": "1.4.5",
+  "latestVersionCode": 42,
+  "latestVersionName": "1.4.6",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "In-app Update check & download now work over active VPN tunnel (0 MB free-net support)",
-    "Separate Connected Message (Logs) & File Note with exact formatting and clickable links",
-    "Duplicate config import warning & clean warning on invalid/unsupported files"
+    "Enabled Xray mux (concurrency 8) & removed tcpFastOpen for smooth V2Ray DNSTT TCP without traffic stalls",
+    "Preserved HTML <a href> links alongside plain URLs in Connected Message (Logs)",
+    "Allow importing locked config when unlocked copy exists; native Warning icon on duplicate/invalid import"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
