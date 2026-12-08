@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 31,
-  "latestVersionName": "1.3.5",
+  "latestVersionCode": 33,
+  "latestVersionName": "1.3.7",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fixed repeated HTTP/1.1 200 OK log spam in proxy mode",
-    "Auto-clear logs on new connection and 5s timeout auto-retry",
-    "Live HTTP Ping logs with latency colors and custom config banner on connect"
+    "Hide TLS/SNI and SSH server banner when config is locked (all protocols)",
+    "Single-line clean Disconnected log and DarkTunnel-style connection flow",
+    "Fixed in-app APK update downloader redirect & fallback handling"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
