@@ -1,12 +1,13 @@
 {
-  "latestVersionCode": 33,
-  "latestVersionName": "1.3.7",
+  "latestVersionCode": 34,
+  "latestVersionName": "1.3.8",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Hide TLS/SNI and SSH server banner when config is locked (all protocols)",
-    "Single-line clean Disconnected log and DarkTunnel-style connection flow",
-    "Fixed in-app APK update downloader redirect & fallback handling"
+    "Real V2Ray tunnel verification (prevents fake connects)",
+    "No repeated device info on 5s reconnect retries",
+    "Direct Share button beside Server (supports Locked .otun file & Otun:// link)",
+    "In-app only update download (no browser redirect)"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
