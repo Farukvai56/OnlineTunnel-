@@ -1,11 +1,12 @@
 {
-  "latestVersionCode": 37,
-  "latestVersionName": "1.4.1",
+  "latestVersionCode": 38,
+  "latestVersionName": "1.4.2",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fixed Connection closed after HTTP/1.1 200 OK using parallel 15s V2Ray tunnel verification (gstatic, cloudflare, 1.1.1.1:443)",
-    "Includes v1.4.0 battery optimization, real TUN bandwidth stats, and offline/online version lock"
+    "Strict real HTTP tunnel verification (eliminates all fake connects on V2Ray)",
+    "Direct native libxray routing without Java TLS/TCP relay stalls & removed FakeDNS",
+    "10s minimum HTTP Ping timeout to prevent repeated ping timeouts"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
