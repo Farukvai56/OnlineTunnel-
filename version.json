@@ -1,11 +1,12 @@
 {
-  "latestVersionCode": 44,
-  "latestVersionName": "1.4.8",
+  "latestVersionCode": 45,
+  "latestVersionName": "1.4.9",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Prevented splash logo and welcome dialog from reappearing when returning from background or active VPN",
-    "Includes all v1.4.7 active-server lock, real TUN stats, and locked share improvements"
+    "Masked locked domain/IP/port across ConfigScreen, GalaxyServerMap, and locked Share exports",
+    "Added 1-tap CloudFront WS, VLESS Reality, SSH WS, and SSH SSL bypass protocols",
+    "Shortened protocol display names & native Material Warning icons"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
