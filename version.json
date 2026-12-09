@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 45,
-  "latestVersionName": "1.4.9",
+  "latestVersionCode": 46,
+  "latestVersionName": "1.5.0",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Masked locked domain/IP/port across ConfigScreen, GalaxyServerMap, and locked Share exports",
-    "Added 1-tap CloudFront WS, VLESS Reality, SSH WS, and SSH SSL bypass protocols",
-    "Shortened protocol display names & native Material Warning icons"
+    "Locked config imports now always save as a separate server (never overwrite unlocked server)",
+    "Active VPN server stays locked while connected; native Material Warning icons",
+    "Includes all v1.4.9 CloudFront/Reality/SSH WS/SSL protocols and locked host masking"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
