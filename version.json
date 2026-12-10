@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 46,
-  "latestVersionName": "1.5.0",
+  "latestVersionCode": 47,
+  "latestVersionName": "1.5.1",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Locked config imports now always save as a separate server (never overwrite unlocked server)",
-    "Active VPN server stays locked while connected; native Material Warning icons",
-    "Includes all v1.4.9 CloudFront/Reality/SSH WS/SSL protocols and locked host masking"
+    "Fixed VLESS WebSocket TLS with mismatched SNI/Host/IP using Xray 26.11.9 pinnedPeerCertSha256 & fingerprint",
+    "Improved SlowDNS resolver normalization for UDP (:53), DoT (:853), and DoH endpoints",
+    "Includes all v1.5.0 locked import separation, active server lock, and CloudFront/Reality/SSH protocols"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
