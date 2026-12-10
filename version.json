@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 47,
-  "latestVersionName": "1.5.1",
+  "latestVersionCode": 48,
+  "latestVersionName": "1.5.2",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Fixed VLESS WebSocket TLS with mismatched SNI/Host/IP using Xray 26.11.9 pinnedPeerCertSha256 & fingerprint",
-    "Improved SlowDNS resolver normalization for UDP (:53), DoT (:853), and DoH endpoints",
-    "Includes all v1.5.0 locked import separation, active server lock, and CloudFront/Reality/SSH protocols"
+    "Hardened v4 config protection (Otun4://): native-only key derivation for arm64 & 32-bit (zero Kotlin fallback)",
+    "Added Anti-Frida, Anti-Xposed, Anti-Debug, and APK Signature SHA-256 binding in native shield",
+    "Added dual-mode lock: Passwordless Auto-Lock v4 and Optional Password Lock v4 (PBKDF2-HMAC-SHA256)"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
