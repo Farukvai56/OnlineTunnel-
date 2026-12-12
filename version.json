@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 48,
-  "latestVersionName": "1.5.2",
+  "latestVersionCode": 54,
+  "latestVersionName": "1.5.8",
   "forceUpdate": true,
   "sizeLabel": "21 MB",
   "changelog": [
-    "Hardened v4 config protection (Otun4://): native-only key derivation for arm64 & 32-bit (zero Kotlin fallback)",
-    "Added Anti-Frida, Anti-Xposed, Anti-Debug, and APK Signature SHA-256 binding in native shield",
-    "Added dual-mode lock: Passwordless Auto-Lock v4 and Optional Password Lock v4 (PBKDF2-HMAC-SHA256)"
+    "True long-press drag-and-drop reordering for server cards (removed arrow buttons)",
+    "Brighter, more vivid custom gallery wallpaper rendering",
+    "Native Material icons on Home and Logs swipe indicator pills"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
